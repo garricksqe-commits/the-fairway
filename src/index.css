@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Manrope", sans-serif;
+
+  --color-primary: #001d0e;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #133321;
+  --color-on-primary-container: #7a9c84;
+  
+  --color-secondary: #6a5e33;
+  --color-secondary-container: #f3e2ac;
+  
+  --color-surface: #f9f9f8;
+  --color-surface-container-low: #f3f4f3;
+  --color-surface-container: #edeeed;
+  --color-surface-container-high: #e7e8e7;
+  --color-surface-container-highest: #e1e3e2;
+  --color-surface-container-lowest: #ffffff;
+  
+  --color-on-surface: #191c1c;
+  --color-on-surface-variant: #424843;
+  --color-outline: #727972;
+  --color-outline-variant: #c2c8c1;
+  
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+}
+
+.glass-effect {
+  @apply bg-surface/80 backdrop-blur-3xl;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
